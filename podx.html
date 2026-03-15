@@ -1,0 +1,23 @@
+from sklearn import tree
+
+# Step 1: Data taiyar karein (Features)
+# Maan lijiye: [Number]
+features = [[-10], [-5], [0], [5], [10], [20]]
+
+# Step 2: Labels (0 = Negative, 1 = Positive)
+labels = [0, 0, 1, 1, 1, 1]
+
+# Step 3: AI Model choose karein (Decision Tree)
+classifier = tree.DecisionTreeClassifier()
+
+# Step 4: AI ko train karein (Fit the data)
+classifier = classifier.fit(features, labels)
+
+# Step 5: AI se sawal pucheinh
+nayanumber = [[-15]]
+prediction = classifier.predict(nayanumber)
+
+if prediction == [1]:
+    print("AI kehta hai: Ye ek POSITIVE number hai!")
+else:
+    print("AI kehta hai: Ye ek NEGATIVE number hai!")
